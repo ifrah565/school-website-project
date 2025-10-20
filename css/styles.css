@@ -1,0 +1,46 @@
+/* styles.css - custom styles */
+
+:root {
+  --primary: #0d6efd;
+  --muted: #6c757d;
+  --max-width: 1100px;
+}
+
+body {
+  scroll-behavior: smooth;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+header .carousel-caption {
+  bottom: 40%;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.45);
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+#mainNavbar .nav-link {
+  color: rgba(255,255,255,0.9);
+}
+
+#mainNavbar .nav-link.active {
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+footer {
+  position: relative;
+}
+
+/* Slight accent for sections */
+section {
+  padding-top: 70px; /* offset for fixed navbar */
+}
+
+/* Make hero height responsive */
+@media (max-width: 768px) {
+  header .carousel-item { height: 300px; }
+  .card img { height: 180px; }
+}
